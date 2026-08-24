@@ -1,0 +1,62 @@
+@import "tailwindcss";
+
+.theme-forest {
+  --text-color: #e2e8f0;
+  --bg-color: #0f172a;
+  --accent-color: #10b981;
+  --card-bg: rgba(15, 23, 42, 0.3);
+  --bg-overlay: rgba(15, 23, 42, 0.01);
+}
+
+.theme-snow {
+  --text-color: #1e293b;
+  --bg-color: #f8fafc;
+  --accent-color: #3b82f6;
+  --card-bg: rgba(255, 255, 255, 0.6);
+  --bg-overlay: rgba(255, 255, 255, 0.01); 
+}
+
+.theme-chess {
+  --text-color: #ffffff;
+  --bg-color: #000000;
+  --accent-color: #f59e0b;
+  --card-bg: rgba(20, 20, 20, 0.4);
+  --bg-overlay: rgba(0, 0, 0, 0.01);
+}
+
+body {
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  transition: background-color 0.5s ease-in-out, color 0.5s ease-in-out;
+  min-height: 100vh;
+}
+
+/* Animación de Carrusel */
+@keyframes scroll-left {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+@keyframes scroll-right {
+  0% { transform: translateX(-50%); }
+  100% { transform: translateX(0); }
+}
+
+.animate-marquee-left {
+  animation: scroll-left 35s linear infinite;
+  width: max-content;
+  will-change: transform; 
+  transform: translateZ(0);
+}
+
+.animate-marquee-right {
+  animation: scroll-right 35s linear infinite;
+  width: max-content;
+  will-change: transform;
+  transform: translateZ(0);
+}
+
+.animate-marquee-left:hover,
+.animate-marquee-right:hover {
+  animation-play-state: paused;
+}

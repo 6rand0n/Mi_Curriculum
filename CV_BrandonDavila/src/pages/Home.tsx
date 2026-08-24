@@ -1,10 +1,13 @@
-const Home = () => {
-	return (
-		<div>
-			<h1>Home</h1>
-			<p>Welcome to the Home page!</p>
-		</div>
-	);
-};
+import Hero from '@/components/Hero'
+import Skills from '@/components/Skills'
 
-export default Home;
+const Home = () => {
+  return (
+    <main>
+      <Hero />
+      <Skills />
+    </main>
+  )
+}
+
+export default Home

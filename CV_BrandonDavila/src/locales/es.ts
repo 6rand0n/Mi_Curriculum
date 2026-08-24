@@ -17,5 +17,27 @@ export const es = {
     portfolioPage: {
         header: '...',
         items: [ '...' ]
+    },
+
+    hero: {
+        greeting: 'Hola, soy',
+        name: 'Brandon Davila',
+        role: 'Desarrollador Web & Estudiante de Ing. en Sistemas',
+        description: 'Apasionado por la creación de aplicaciones web escalables, bases de datos y la automatización de procesos.',
+    },
+
+    skills: {
+        title: 'Habilidades & Tecnologías',
+        softSkills: [
+            'Aprendizaje rápido',
+            'Comprensión ágil',
+            'Cuidado al detalle',
+            'Razonamiento lógico'
+        ],
+        languagesTitle: 'Idiomas',
+        languages: [
+            { name: 'Español', level: 'C2 (Nativo)' },
+            { name: 'Inglés', level: 'B1 (Intermedio)' }
+        ]
     }
 }

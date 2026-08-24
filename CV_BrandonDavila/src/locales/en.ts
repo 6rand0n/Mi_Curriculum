@@ -21,7 +21,7 @@ export const en = {
 
     hero: {
         greeting: 'Hello, I am',
-        name: 'Brandon Davila',
+        name: 'Brandon Javier Becerra Dávila',
         role: 'Web Developer & Computer Systems Engineering Student',
         description: 'Passionate about building scalable web applications, databases, and process automation.',
     },

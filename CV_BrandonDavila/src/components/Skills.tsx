@@ -59,7 +59,7 @@ const Skills = () => {
     )
 
     return (
-        <section className="py-20 px-4 flex flex-col items-center overflow-hidden">
+        <section className="snap-center min-h-screen flex flex-col justify-center items-center py-20 px-4 overflow-hidden pt-24">
 
             <div className="flex flex-col items-center max-w-4xl w-full p-4 rounded-[2rem] backdrop-blur-xl border border-gray-500/20 shadow-2xl bg-[var(--card-bg)] transition-all duration-300">
                 <h2 className="text-3xl md:text-5xl font-extrabold text-[var(--text-color)]">

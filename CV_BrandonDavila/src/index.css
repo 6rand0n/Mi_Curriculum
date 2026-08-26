@@ -31,6 +31,12 @@ body {
   min-height: 100vh;
 }
 
+/* Scroll Snap */
+html {
+  scroll-snap-type: y mandatory;
+  scroll-behavior: smooth;
+}
+
 /* Animación de Carrusel */
 @keyframes scroll-left {
   0% { transform: translateX(0); }

@@ -1,5 +1,5 @@
 import { useTranslation } from '@/hooks/useTranslation'
-import { FiGithub, FiLinkedin, FiMail } from 'react-icons/fi'
+import { FiGithub, FiLinkedin, FiMail, FiMapPin } from 'react-icons/fi'
 import { TbFileCv } from 'react-icons/tb'
 import perfilImg from '@/assets/perfil.jpg'
 
@@ -7,7 +7,7 @@ const Hero = () => {
     const { hero } = useTranslation()
 
     return (
-        <header className="min-h-[80vh] flex items-center justify-center p-8">
+        <header className="snap-center min-h-screen flex items-center justify-center pt-15">
             <div className="flex flex-col items-center text-center max-w-4xl gap-8 p-10 md:p-14 rounded-[2rem] backdrop-blur-xl border border-gray-500/20 shadow-2xl bg-[var(--card-bg)] transition-all duration-300">
                 
                 <div className="w-40 h-40 rounded-full border-4 overflow-hidden shadow-xl border-[var(--accent-color)]">
@@ -31,6 +31,11 @@ const Hero = () => {
                         {hero.description}
                     </p>
 
+                    <div className="flex items-center gap-2 text-[var(--accent-color)] font-medium mb-6 bg-[var(--bg-color)]/50 px-4 py-1.5 rounded-full border border-gray-500/20 shadow-sm">
+                        <FiMapPin />
+                        <span>Aguascalientes, México</span>
+                    </div>
+
                     {/* Botones */}
                     <div className="flex gap-4 justify-center flex-wrap">
                         <a 
@@ -38,7 +43,7 @@ const Hero = () => {
                             target="_blank" 
                             rel="noopener noreferrer" 
                             title="GitHub"
-                            className="p-4 rounded-2xl text-[var(--text-color)] transition-all duration-300 hover:-translate-y-1 hover:scale-110 hover:bg-[var(--accent-color)]/20 hover:shadow-[0_0_25px_var(--accent-color)]"
+                            className="px-4 py-1.5 rounded-2xl text-[var(--text-color)] transition-all duration-300 hover:-translate-y-1 hover:scale-110 hover:bg-[var(--accent-color)]/20 hover:shadow-[0_0_25px_var(--accent-color)]"
                         >
                             <FiGithub className="text-4xl" />
                         </a>
@@ -48,7 +53,7 @@ const Hero = () => {
                             target="_blank" 
                             rel="noopener noreferrer" 
                             title="LinkedIn"
-                            className="p-4 rounded-2xl text-[var(--text-color)] transition-all duration-300 hover:-translate-y-1 hover:scale-110 hover:bg-[var(--accent-color)]/20 hover:shadow-[0_0_25px_var(--accent-color)]"
+                            className="px-4 py-1.5 rounded-2xl text-[var(--text-color)] transition-all duration-300 hover:-translate-y-1 hover:scale-110 hover:bg-[var(--accent-color)]/20 hover:shadow-[0_0_25px_var(--accent-color)]"
                         >
                             <FiLinkedin className="text-4xl" />
                         </a>
@@ -56,7 +61,7 @@ const Hero = () => {
                         <a 
                             href="mailto:brandonjavier03@gmail.com" 
                             title="E-Mail"
-                            className="p-4 rounded-2xl text-[var(--text-color)] transition-all duration-300 hover:-translate-y-1 hover:scale-110 hover:bg-[var(--accent-color)]/20 hover:shadow-[0_0_25px_var(--accent-color)]"
+                            className="px-4 py-1.5 rounded-2xl text-[var(--text-color)] transition-all duration-300 hover:-translate-y-1 hover:scale-110 hover:bg-[var(--accent-color)]/20 hover:shadow-[0_0_25px_var(--accent-color)]"
                         >
                             <FiMail className="text-4xl" />
                         </a>
@@ -65,7 +70,7 @@ const Hero = () => {
                             href="/CV_BrandonDavila.pdf" 
                             download 
                             title="CV"
-                            className="p-4 rounded-2xl text-[var(--text-color)] transition-all duration-300 hover:-translate-y-1 hover:scale-110 hover:bg-[var(--accent-color)]/20 hover:shadow-[0_0_25px_var(--accent-color)]"
+                            className="px-4 py-1.5 rounded-2xl text-[var(--text-color)] transition-all duration-300 hover:-translate-y-1 hover:scale-110 hover:bg-[var(--accent-color)]/20 hover:shadow-[0_0_25px_var(--accent-color)]"
                         >
                             <TbFileCv className="text-4xl" />
                         </a>

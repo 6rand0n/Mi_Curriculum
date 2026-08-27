@@ -1,9 +1,7 @@
-import { describe, it, expect } from 'vitest' 
-import '@testing-library/jest-dom'
+import { describe, it, expect } from 'vitest'
 import { render, screen } from '@testing-library/react'
 import { BrowserRouter } from 'react-router-dom'
-
-import Navbar from '@/components/Navbar' 
+import Navbar from '@/components/Navbar'
 
 describe('Navbar', () => {
     it('renders name', () => {
@@ -14,7 +12,7 @@ describe('Navbar', () => {
         )
 
         expect(
-            screen.getByText('Brandon Davila')
+            screen.getByRole('link', { name: /brandon davila/i })
         ).toBeInTheDocument()
     })
 })

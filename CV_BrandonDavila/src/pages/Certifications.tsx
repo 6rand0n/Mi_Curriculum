@@ -4,6 +4,13 @@ import { FiExternalLink } from 'react-icons/fi'
 const Certifications = () => {
     const { certifications } = useTranslation()
 
+    const formatUrl = (path: string) => {
+        if (!path || path.startsWith('http://') || path.startsWith('https://')) {
+            return path;
+        }
+        return `${import.meta.env.BASE_URL}${path.replace(/^\//, '')}`;
+    }
+
     return (
         <main className="min-h-screen pt-5 pb-15 px-4 md:px-8 max-w-7xl mx-auto">
             
@@ -20,7 +27,7 @@ const Certifications = () => {
                         className="group relative h-72 md:h-80 rounded-3xl overflow-hidden border border-gray-500/30 shadow-lg cursor-pointer bg-[var(--bg-color)]"
                     >
                         <img 
-                            src={cert.image} 
+                            src={formatUrl(cert.image)} 
                             alt={cert.title} 
                             className="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
                         />
@@ -31,7 +38,7 @@ const Certifications = () => {
                         {/* Capa de desenfoque y botón central (Aparece en Hover) */}
                         <div className="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300 backdrop-blur-sm bg-black/40">
                             <a 
-                                href={cert.link} 
+                                href={formatUrl(cert.link)} 
                                 target="_blank" 
                                 rel="noopener noreferrer"
                                 className="flex items-center gap-2 px-6 py-3 rounded-full font-bold bg-[var(--accent-color)] text-[var(--bg-color)] transform translate-y-4 group-hover:translate-y-0 transition-all duration-300 shadow-[0_0_20px_var(--accent-color)]/50"

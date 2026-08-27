@@ -67,7 +67,7 @@ const Hero = () => {
                         </a>
 
                         <a 
-                            href="/CV_BrandonDavila.pdf" 
+                            href={`${import.meta.env.BASE_URL}CV_BrandonDavila.pdf`} 
                             download 
                             title="CV"
                             className="px-4 py-1.5 rounded-2xl text-[var(--text-color)] transition-all duration-300 hover:-translate-y-1 hover:scale-110 hover:bg-[var(--accent-color)]/20 hover:shadow-[0_0_25px_var(--accent-color)]"

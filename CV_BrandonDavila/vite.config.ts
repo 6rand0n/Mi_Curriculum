@@ -6,10 +6,11 @@ import path from 'path'
 // https://vite.dev/config/
 export default defineConfig({
   plugins: [react(), tailwindcss()],
+  base: '/Mi_Curriculum/',
   test: {
 		globals: true,
 		environment: 'jsdom',
-		setupFiles: './src/tests/setup.test.tsx'
+		setupFiles: './src/tests/setup.ts'
 	},
   resolve: {
     alias: {

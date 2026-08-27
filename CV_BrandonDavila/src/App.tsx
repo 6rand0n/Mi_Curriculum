@@ -13,7 +13,7 @@ function App() {
 
   return (
     <>
-      <BrowserRouter>
+      <BrowserRouter basename={import.meta.env.BASE_URL}>
       
         {/* Contenedor de Fondos Fijos */}
         <div className="fixed inset-0 -z-10 pointer-events-none bg-[var(--bg-color)] transition-colors duration-500">
@@ -21,19 +21,19 @@ function App() {
             className={`absolute inset-0 bg-cover bg-center transition-opacity duration-700 ease-in-out ${
               theme === 'forest' ? 'opacity-100' : 'opacity-0'
             }`}
-            style={{ backgroundImage: "url('/wallpapers/forest.jpg')" }}
+            style={{ backgroundImage: `url('${import.meta.env.BASE_URL}wallpapers/forest.jpg')` }}
           />
           <div 
             className={`absolute inset-0 bg-cover bg-center transition-opacity duration-700 ease-in-out ${
               theme === 'snow' ? 'opacity-100' : 'opacity-0'
             }`}
-            style={{ backgroundImage: "url('/wallpapers/snow.jpg')" }}
+            style={{ backgroundImage: `url('${import.meta.env.BASE_URL}wallpapers/snow.jpg')` }}
           />
           <div 
             className={`absolute inset-0 bg-cover bg-center transition-opacity duration-700 ease-in-out ${
               theme === 'chess' ? 'opacity-100' : 'opacity-0'
             }`}
-            style={{ backgroundImage: "url('/wallpapers/chess.jpg')" }}
+            style={{ backgroundImage: `url('${import.meta.env.BASE_URL}wallpapers/chess.jpg')` }}
           />
           
           {/* Overlay que se anima mediante CSS variables */}

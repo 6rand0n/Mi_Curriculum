@@ -2,6 +2,7 @@ import { useEffect } from 'react'
 import { BrowserRouter } from 'react-router-dom'
 import { AppRouter } from '@/app/AppRouter'
 import { useThemeStore } from "@/store/useThemeStore";
+import { ScrollToTop } from "@/components/ScrollToTop";
 import Navbar from '@/components/Navbar'
 
 function App() {
@@ -42,6 +43,8 @@ function App() {
             style={{ backgroundColor: 'var(--bg-overlay)' }} 
           />
         </div>
+
+        <ScrollToTop />
 
         {/* Contenido */}
 

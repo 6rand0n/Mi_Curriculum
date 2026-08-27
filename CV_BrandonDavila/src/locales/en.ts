@@ -110,5 +110,29 @@ export const en = {
                 link: '/certs/ai-data.pdf'
             }
         ]
+    },
+
+    portfolio: {
+        title: 'Projects',
+        demoButton: 'Website',
+        githubButton: 'GitHub',
+        projects: [
+            {
+                title: 'RAG Agent for PDF Queries',
+                description: 'RAG agent developed in Python that allows querying information in PDF documents using natural language. Implements the Retrieval-Augmented Generation architecture with LangChain.',
+                image: '/projects/rag-agent.png',
+                tech: ['Python', 'FastAPI', 'LangChain', 'FAISS', 'Docker'],
+                github: 'https://github.com/6rand0n/AgenteRAG',
+                demo: ''
+            },
+            {
+                title: 'DevProfile',
+                description: 'Web application to dynamically create professional resumes through interactive forms. It allows real-time CV previewing, statistics generation, and PDF exporting.',
+                image: '/projects/dev-profile.jpg',
+                tech: ['React', 'Tailwind CSS', 'jsPDF', 'Recharts'],
+                github: 'https://github.com/Gael1435/Proyecto_Final_Tecnologias_Web',
+                demo: 'https://proyecto-final-tecnologias-web.vercel.app/'
+            }
+        ]
     }
 }

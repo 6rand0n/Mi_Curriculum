@@ -82,18 +82,18 @@ export const es = {
                 link: '/certs/google-it.pdf'
             },
             {
-                title: 'Google Cloud Computing Foundations',
-                issuer: 'Google',
-                date: 'Mayo 2024',
-                image: '/certs/google-cloud.jpg',
-                link: '/certs/google-cloud.pdf'
-            },
-            {
                 title: 'Ciberseguridad de Google',
                 issuer: 'Google',
                 date: 'Abril 2025',
                 image: '/certs/google-cybersecurity.jpg',
                 link: '/certs/google-cybersecurity.pdf'
+            },
+            {
+                title: 'Google Cloud Computing Foundations',
+                issuer: 'Google',
+                date: 'Mayo 2024',
+                image: '/certs/google-cloud.jpg',
+                link: '/certs/google-cloud.pdf'
             },
             {
                 title: 'Blockchain Consultant Professional',
@@ -108,6 +108,30 @@ export const es = {
                 date: 'Noviembre 2023',
                 image: '/certs/ai-data.jpg',
                 link: '/certs/ai-data.pdf'
+            }
+        ]
+    },
+
+    portfolio: {
+        title: 'Proyectos',
+        demoButton: 'Sitio Web',
+        githubButton: 'GitHub',
+        projects: [
+            {
+                title: 'Agente RAG para Consulta de PDFs',
+                description: 'Agente RAG desarrollado en Python que permite consultar información en documentos PDF mediante lenguaje natural. Implementa la arquitectura Retrieval-Augmented Generation con LangChain.',
+                image: '/projects/rag-agent.png', 
+                tech: ['Python', 'FastAPI', 'LangChain', 'FAISS', 'Docker'],
+                github: 'https://github.com/6rand0n/AgenteRAG',
+                demo: '' 
+            },
+            {
+                title: 'DevProfile',
+                description: 'Aplicación web para crear currículums profesionales dinámicamente mediante formularios interactivos. Permite visualizar el CV en tiempo real, generar estadísticas y exportar en PDF.',
+                image: '/projects/dev-profile.jpg',
+                tech: ['React', 'Tailwind CSS', 'jsPDF', 'Recharts'],
+                github: 'https://github.com/Gael1435/Proyecto_Final_Tecnologias_Web',
+                demo: 'https://proyecto-final-tecnologias-web.vercel.app/'
             }
         ]
     }

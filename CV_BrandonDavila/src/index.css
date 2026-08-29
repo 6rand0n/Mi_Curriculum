@@ -24,6 +24,11 @@
   --bg-overlay: rgba(0, 0, 0, 0.01);
 }
 
+html {
+  scroll-behavior: smooth;
+  -webkit-tap-highlight-color: transparent;
+}
+
 body {
   background-color: var(--bg-color);
   color: var(--text-color);
@@ -57,6 +62,8 @@ body {
 }
 
 .animate-marquee-left:hover,
-.animate-marquee-right:hover {
+.animate-marquee-right:hover,
+.animate-marquee-left:active,
+.animate-marquee-right:active {
   animation-play-state: paused;
 }
